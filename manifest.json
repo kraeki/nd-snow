@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "nd-snow",
+  "name": "Snow",
+  "version": "1.2.0",
+  "author": "nd",
+  "description": "Snowfall, powder and snow depth in the ski resorts of Switzerland and Austria within reach of home, with favorites, powder alerts and a mountain wallpaper. Fetches the Open-Meteo forecast every two hours (refreshMinutes in ~/.config/nd-snow/settings.json; 0 = only when opened).",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Snow",
+    "description": "Snow in the ski resorts within reach",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/kraeki/nd-snow"
+}
