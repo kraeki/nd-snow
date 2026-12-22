@@ -1,0 +1,12 @@
+[build]
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# A screen lives at /snow/<uid>; the page reads the uid from the address.
+[[redirects]]
+  from = "/snow/:id"
+  to = "/snow/index.html"
+  status = 200
