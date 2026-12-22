@@ -120,11 +120,26 @@ check the resort's own report before you drive.
 - Summit heights: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL)
 - Country outlines: [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 
+## On the web
+
+[kraeki-fun.netlify.app/snow](https://kraeki-fun.netlify.app/snow/) shows the
+same wallpaper in a browser: make a screen, star up to 12 resorts, and switch
+between the three styles and a dozen color themes. A screen has no account; it
+lives at `/snow/<uid>`, and whoever has that address can see and change it.
+
+The source is in `web/` and uses this plugin's `Model.js`, `Data.js` and
+translations. `npm run build` there writes the site to `web/dist`: static files,
+two Netlify Functions (screens and the forecast) and their storage in Netlify
+Blobs.
+
 ## Development
 
 ```bash
 node test.js                   # the logic in Model.js
 omarchy plugin validate .
+cd web && npm install
+npm test                       # the web version's functions
+npm run dev                    # the web version on http://localhost:8787/snow/
 ```
 
 ## License
